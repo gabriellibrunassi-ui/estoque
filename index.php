@@ -1,10 +1,11 @@
 <?php
-require_once __DIR__ .'/includes/init.php'
+require_once __DIR__ . '/includes/init.php';
 
-$produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchA11
+$produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchAll();
 
-require_once __DIR__ .'/includes/header.php'
+$titulo = 'Produtos';
 
+require_once __DIR__ . '/includes/header.php';
 ?>
 
 <h2>Essa é a página inicial</h2>
@@ -43,5 +44,5 @@ require_once __DIR__ .'/includes/header.php'
 <?php endif; ?>
 
 <?php
-require_once __DIR__ .'/includes/footer.php'
+require_once __DIR__ . '/includes/footer.php'
 ?>
